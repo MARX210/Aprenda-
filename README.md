@@ -2,6 +2,8 @@
 
 Site para quem está aprendendo a usar o celular e o computador. Os jogos treinam a digitação e as aulas, com voz, ensinam situações reais como Pix, consulta e golpe.
 
+No ar em https://aprendamaisjogos.netlify.app. Todo push na `main` atualiza o site sozinho.
+
 ## Como abrir
 
 É um site estático, sem instalação. Na pasta do projeto:
